@@ -5,10 +5,8 @@ node_modules/
 dist/
 
 # Environment variables
-.env
 
 # IDE and editor files
-.vscode/
 .idea/
 
 # Logs
@@ -23,3 +21,4 @@ coverage/
 # Miscellaneous
 .DS_Store
 Thumbs.db
+config.bat
